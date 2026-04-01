@@ -1,0 +1,25 @@
+{
+  "name": "kds-stub-backend",
+  "version": "1.0.0",
+  "description": "KDS Phase 2 WebSocket Stub Backend - Lightweight server for testing WebSocket functionality",
+  "main": "server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": [
+    "kds",
+    "websocket",
+    "stub",
+    "backend"
+  ],
+  "author": "Team Claw",
+  "license": "MIT",
+  "dependencies": {
+    "ws": "^8.15.0"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}
